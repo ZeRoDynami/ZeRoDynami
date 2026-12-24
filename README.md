@@ -12,18 +12,18 @@ high-performance infrastructure.
 
 ## Projects
 
-- [IoT Projects](https://github.com/ZeRoDynami/IoT-Projects) — Arduino and
+- [IoT Projects](https://github.com/oneZero-core/IoT-Projects) — Arduino and
   electronics experiments
-- [Python Scripts](https://github.com/ZeRoDynami/PYScripts) — learning
+- [Python Scripts](https://github.com/oneZero-core/PYScripts) — learning
   utilities and automation prototypes
-- [Malware Analysis](https://github.com/ZeRoDynami/Malware-Analysis) — fork of
+- [Malware Analysis](https://github.com/oneZero-core/Malware-Analysis) — fork of
   the upstream [x64dbg](https://github.com/x64dbg/x64dbg) debugger
 
 ## Documents
 
-- [Cloud Secure Architecture](https://github.com/ZeRoDynami/Cloud-Secure-Architecture) —
+- [Cloud Secure Architecture](https://github.com/oneZero-core/Cloud-Secure-Architecture) —
   AWS and Azure security architecture notes
-- [Windows Malware Analysis](https://github.com/ZeRoDynami/Windows-Malware-Analysis) —
+- [Windows Malware Analysis](https://github.com/oneZero-core/Windows-Malware-Analysis) —
   defensive lab guidance
-- [Blockchain](https://github.com/ZeRoDynami/Blockchain) — blockchain study
+- [Blockchain](https://github.com/oneZero-core/Blockchain) — blockchain study
   notes
